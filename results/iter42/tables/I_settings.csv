@@ -1,0 +1,19 @@
+Setting,Value
+Spatial side,41
+Fourier half-band,10
+Fourier side,21
+Sampling fractions,"[0.2, 0.3, 0.4, 0.5]"
+Masks per rate,5
+Noise,0.05
+Patch side,3
+Rank,10
+Penalty,2
+ALOHA iterations,42
+Measured weight,0.995
+L1 weight,0.008
+TV weight,0.004
+Joint weights,"(0.004, 0.004)"
+CS iterations,42
+"Calibration steps (ALOHA, CS)","9, 28"
+Maximum inner TV steps,5
+Full-band RelL2,0.0007224959155694164

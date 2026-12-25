@@ -1,0 +1,8 @@
+Windows-11-10.0.26300-SP0
+Intel64 Family 6 Model 151 Stepping 2, GenuineIntel
+3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]
+numpy 2.3.5
+pandas 2.2.3
+scipy 1.17.0
+skimage 0.26.0
+matplotlib 3.10.8

@@ -1,0 +1,31 @@
+PASS iter42
+100 rows RelL2   max absolute difference 1.241e-13
+100 rows PSNRdB   max absolute difference 3.396e-12
+100 rows Noise   max absolute difference 0
+100 rows MaskSeed   max absolute difference 0
+100 rows NoiseSeed   max absolute difference 0
+NMSE   max absolute difference 9.714e-17
+Iterate selections and errors   max absolute difference 3.407e-11
+23 calibration errors   max absolute difference 3.22e-15
+Zero-fill representative error   max absolute difference 0
+L1-CS representative error   max absolute difference 5.551e-17
+TV-CS representative error   max absolute difference 5.551e-17
+L1-TV-CS representative error   max absolute difference 5.551e-17
+ALOHA representative error   max absolute difference 8.327e-17
+Full-band component errors   max absolute difference 7.199e-17
+Zero-fill component errors   max absolute difference 0
+L1-CS component errors   max absolute difference 5.551e-17
+TV-CS component errors   max absolute difference 5.551e-17
+L1-TV-CS component errors   max absolute difference 8.327e-17
+ALOHA component errors   max absolute difference 8.327e-17
+Friedman statistic   max absolute difference 2.842e-14
+Paired wins   max absolute difference 0
+Adjusted p-values   max absolute difference 0
+DFT adjoint relative difference   max absolute difference 2.311e-15
+Fourier round trip   max absolute difference 9.505e-15
+Hankel round trip   max absolute difference 2.318e-15
+P/S sum   max absolute difference 2.221e-16
+P/S orthogonality   max absolute difference 3.498e-15
+All 20 masks symmetric. Calibration pairs disjoint.
+Central slice coordinate -0.0121951219512
+Mean mode norm / retained spectrum norm 0.019511548
